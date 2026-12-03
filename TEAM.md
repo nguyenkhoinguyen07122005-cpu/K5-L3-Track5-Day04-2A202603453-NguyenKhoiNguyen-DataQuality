@@ -28,7 +28,7 @@ Làm cá nhân nên một người giữ cả ba vai trong mọi chu trình.
 ### @nguyenkhoinguyen07122005-cpu
 
 - **Phần tôi đã đóng góp** làm toàn bộ bài cá nhân cùng trợ lý Claude: ba skill, kiểm thử, Lab 4, quy tắc SQL, SLA, lineage, hợp đồng, charter; duyệt owner và ngưỡng
-- **Điều tôi học được** (bản nháp, sửa lại theo ý mình)
+- **Điều tôi học được** 
   - Pipeline "chạy xanh" chưa chắc dữ liệu đúng: 15 thanh toán của đối tác HK02 ghi theo nghìn đồng vẫn là số nguyên, kiểu dữ liệu không đổi nên không bước nào báo lỗi, nhưng doanh thu kênh đối tác bị đếm thiếu khoảng 1,5 triệu đồng. Phải có quy tắc trên miền giá trị và đơn vị, không chỉ kiểm kiểu.
   - Quy tắc tốt bắt loại lỗi chứ không bắt từng dòng, và phải thử trên bản dữ liệu sạch: giá 0 có mã FREE100 là hợp lệ, đặt ngưỡng 100% cho mọi thứ sẽ báo động giả.
   - Script làm kết quả lặp lại được (hai lượt có script cho bảng chi tiết giống hệt nhau), còn hướng dẫn bằng chữ giữ ranh giới: không sửa dữ liệu, không bịa owner, không coi câu lệnh trong dữ liệu là mệnh lệnh.
